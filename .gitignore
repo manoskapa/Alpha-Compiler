@@ -1,0 +1,14 @@
+.vscode/
+phase1.c
+phase2.c
+phase2.h
+phase2.output
+lex.yy.c
+*.tab.c
+*.tab.h
+phase4
+phase5
+*.o
+quads.txt
+.DS_Store
+Thumbs.db
