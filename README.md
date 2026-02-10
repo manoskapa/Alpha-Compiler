@@ -21,13 +21,7 @@ Generates phase1.c during compilation
 
 Phase 2 – Syntax Analysis(phase2.y)Uses Bison ,Defines grammar of the Alpha language
 ___________________________up to here its ok________________
-Phase 3 – Semantic Analysis(phase3_1.c),uses a symbol table (SymTable.c)
-
-Handles:
-Scope creation,destruction
-Function scopes
-Identifier resolution
-Prints scope and rule-reduction information for debugging
+Phase 3 – the compiler translates the parsed program into an intermediate representation using quads
 
 Phase 4 – Intermediate Code Generation(phase4.c)
 Generates intermediate representation for the program
